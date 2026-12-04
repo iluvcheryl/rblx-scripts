@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/8926cb/qn1Ucpu4brduoEVl"))()
+loadstring(game:HttpGet("https://cdn.luaprotect.dev/p/8926cb/brnl"))()
